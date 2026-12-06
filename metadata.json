@@ -1,0 +1,6 @@
+{
+  "name": "Velvet Studio",
+  "description": "Burgundy glass studio dashboard with odometer analytics, projects board, clients, invoices with CSV export, schedule, inbox, media, activity feed, command search, and persistent time tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
